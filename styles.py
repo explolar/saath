@@ -1,4 +1,4 @@
-"""Saath visual style — dark, warm, "midnight conversation" palette.
+"""Saath visual style — clean white with warm amber accent.
 
 Single CSS block + a hero HTML block. Injected via st.markdown(unsafe_allow_html=True).
 """
@@ -10,8 +10,8 @@ footer { visibility: hidden; height: 0; }
 header[data-testid="stHeader"] { background: transparent; z-index: 999; }
 
 .stApp {
-    background: #0e0f14;
-    color: #e8e3d8;
+    background: #ffffff;
+    color: #1f1d18;
 }
 .block-container {
     padding-top: 1rem !important;
@@ -22,24 +22,25 @@ header[data-testid="stHeader"] { background: transparent; z-index: 999; }
     margin: -1rem -1rem 8px -1rem;
     padding: 18px 24px 12px;
     text-align: center;
-    border-bottom: 1px solid #2a2b33;
+    border-bottom: 1px solid #ece7da;
+    background: #ffffff;
 }
 .saath-icon { display: none; }
 .saath-title {
     font-size: 1.7rem;
     font-weight: 700;
-    color: #e8a85a;
+    color: #b8762e;
     letter-spacing: -0.5px;
     margin: 0;
 }
 .saath-subtitle {
-    color: #6f6a5e;
+    color: #8a8270;
     font-size: 0.78rem;
     margin-top: 2px;
     letter-spacing: 0.04em;
 }
 .saath-disclaimer {
-    color: #6f6a5e;
+    color: #8a8270;
     font-size: 0.74rem;
     line-height: 1.45;
     margin: 10px auto 4px;
@@ -50,68 +51,68 @@ header[data-testid="stHeader"] { background: transparent; z-index: 999; }
     padding: 0;
 }
 .saath-disclaimer strong {
-    color: #c8c3b8;
+    color: #4a4338;
     font-weight: 600;
 }
 
-/* Crisis banner — calm red, not shouty */
+/* Crisis banner — muted red on cream */
 .saath-crisis-banner {
-    background: #251818;
-    border: 1px solid #4a2a2a;
+    background: #fff5f5;
+    border: 1px solid #f0c8c8;
     border-radius: 10px;
     padding: 10px 14px;
     margin: 10px 0;
-    color: #d4a8a8;
+    color: #8a3030;
     font-size: 0.85rem;
     line-height: 1.5;
 }
-.saath-crisis-banner strong { color: #e8a8a8; }
+.saath-crisis-banner strong { color: #6a1f1f; }
 .saath-crisis-banner a {
-    color: #e8a85a; font-weight: 600; text-decoration: none;
+    color: #b8762e; font-weight: 600; text-decoration: none;
 }
 .saath-crisis-banner a:hover {
-    text-decoration: underline; color: #f0bb74;
+    text-decoration: underline; color: #a36422;
 }
 
 /* PHQ-9 / GAD-7 question card */
 .phq-progress {
-    background: #1a1b22; border-radius: 999px; height: 4px;
+    background: #f3efe7; border-radius: 999px; height: 4px;
     overflow: hidden; margin: 8px 0 18px 0;
 }
 .phq-progress > div {
-    background: #e8a85a;
+    background: #b8762e;
     height: 100%; transition: width 240ms ease;
 }
 .phq-q-num {
-    color: #6f6a5e; font-size: 0.74rem;
+    color: #8a8270; font-size: 0.74rem;
     letter-spacing: 0.1em; text-transform: uppercase;
 }
 .phq-q-text {
-    color: #e8e3d8; font-size: 1.1rem; font-weight: 500;
+    color: #1f1d18; font-size: 1.1rem; font-weight: 500;
     line-height: 1.55; margin: 6px 0 18px 0;
 }
 
 /* Result card */
 .saath-result {
-    background: #181922;
-    border: 1px solid #2a2b33;
+    background: #faf7f0;
+    border: 1px solid #ece7da;
     border-radius: 14px; padding: 20px;
     margin: 10px 0;
 }
 .saath-result.crisis {
-    background: #251818;
-    border-color: #4a2a2a;
+    background: #fff5f5;
+    border-color: #f0c8c8;
 }
 .saath-result-score {
-    font-size: 2.6rem; font-weight: 700; color: #e8a85a; line-height: 1;
+    font-size: 2.6rem; font-weight: 700; color: #b8762e; line-height: 1;
 }
-.saath-result.crisis .saath-result-score { color: #e89090; }
+.saath-result.crisis .saath-result-score { color: #a04545; }
 .saath-result-label {
-    color: #9a9385; font-size: 0.92rem; margin-top: 4px; letter-spacing: 0.04em;
+    color: #6e6960; font-size: 0.92rem; margin-top: 4px; letter-spacing: 0.04em;
 }
-.saath-result.crisis .saath-result-label { color: #d4a8a8; }
+.saath-result.crisis .saath-result-label { color: #8a3030; }
 .saath-result-body {
-    color: #c8c3b8; line-height: 1.55; margin-top: 12px; font-size: 0.92rem;
+    color: #2f2c25; line-height: 1.55; margin-top: 12px; font-size: 0.92rem;
 }
 
 /* Chat bubbles — borderless, subtle tints */
@@ -121,88 +122,88 @@ header[data-testid="stHeader"] { background: transparent; z-index: 999; }
     border: none;
 }
 [data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-assistant"]) {
-    background: #181922;
+    background: #faf7f0;
 }
 [data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-user"]) {
-    background: #1f1d18;
+    background: #f5f1e8;
 }
 [data-testid="stChatMessage"] p,
 [data-testid="stChatMessage"] li,
 [data-testid="stChatMessage"] div {
-    color: #e8e3d8;
+    color: #1f1d18;
 }
 
 /* Buttons — flat, warm */
 .stButton > button, .stDownloadButton > button {
     border-radius: 8px;
-    border: 1px solid #3a3b44;
-    background: #181922;
-    color: #e8e3d8;
+    border: 1px solid #d8d2c2;
+    background: #ffffff;
+    color: #1f1d18;
     font-weight: 500;
     transition: all 160ms ease;
 }
 .stButton > button:hover, .stDownloadButton > button:hover {
-    border-color: #e8a85a;
-    background: #1f2030;
-    color: #e8a85a;
+    border-color: #b8762e;
+    background: #faf5e8;
+    color: #b8762e;
 }
 .stButton > button[kind="primary"] {
-    background: #e8a85a;
-    border: 1px solid #e8a85a;
-    color: #0e0f14;
+    background: #b8762e;
+    border: 1px solid #b8762e;
+    color: #ffffff;
     font-weight: 600;
 }
 .stButton > button[kind="primary"]:hover {
-    background: #f0bb74;
-    border-color: #f0bb74;
-    color: #0e0f14;
+    background: #a36422;
+    border-color: #a36422;
+    color: #ffffff;
 }
 
 /* Selectbox */
 [data-baseweb="select"] > div {
-    background: #181922 !important;
-    border-color: #3a3b44 !important;
-    color: #e8e3d8 !important;
+    background: #ffffff !important;
+    border-color: #d8d2c2 !important;
+    color: #1f1d18 !important;
 }
 [data-baseweb="popover"] {
-    background: #181922 !important;
+    background: #ffffff !important;
 }
 label {
-    color: #9a9385 !important;
+    color: #6e6960 !important;
 }
 
 /* Chat input */
 [data-testid="stChatInput"] {
     border-radius: 12px;
-    border: 1px solid #3a3b44;
-    background: #181922;
+    border: 1px solid #d8d2c2;
+    background: #ffffff;
 }
 [data-testid="stChatInput"]:focus-within {
-    border-color: #e8a85a;
-    box-shadow: 0 0 0 1px #e8a85a;
+    border-color: #b8762e;
+    box-shadow: 0 0 0 1px #b8762e;
 }
 [data-testid="stChatInput"] textarea {
-    color: #e8e3d8 !important;
+    color: #1f1d18 !important;
     background: transparent !important;
 }
 
 /* Markdown text */
 .stMarkdown, .stMarkdown p, .stMarkdown li, .stMarkdown div {
-    color: #c8c3b8;
+    color: #2f2c25;
 }
-.stMarkdown strong { color: #e8e3d8; }
-.stMarkdown a { color: #e8a85a; text-decoration: none; }
-.stMarkdown a:hover { color: #f0bb74; text-decoration: underline; }
+.stMarkdown strong { color: #1f1d18; }
+.stMarkdown a { color: #b8762e; text-decoration: none; }
+.stMarkdown a:hover { color: #a36422; text-decoration: underline; }
 
-/* Alerts (warning/error) — match dark */
+/* Alerts (warning/error) — light cream */
 [data-testid="stAlert"] {
-    background: #251818;
-    border: 1px solid #4a2a2a;
-    color: #d4a8a8;
+    background: #fff5f5;
+    border: 1px solid #f0c8c8;
+    color: #8a3030;
     border-radius: 10px;
 }
-[data-testid="stAlert"] p { color: #d4a8a8; }
-[data-testid="stAlert"] strong { color: #e8a8a8; }
+[data-testid="stAlert"] p { color: #8a3030; }
+[data-testid="stAlert"] strong { color: #6a1f1f; }
 
 /* Mobile */
 @media (max-width: 768px) {

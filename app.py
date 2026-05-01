@@ -160,7 +160,7 @@ def result_message(res: dict) -> str:
 def render_intro() -> None:
     st.markdown(
         "<div style='text-align:center; max-width: 640px; margin: 18px auto 14px; "
-        "color: #c8c3b8; font-size: 1rem; line-height: 1.6;'>"
+        "color: #2f2c25; font-size: 1rem; line-height: 1.6;'>"
         "Hey. Glad you came by.<br><br>"
         "Want a quick check-in first, or just talk?"
         "</div>",
@@ -328,7 +328,7 @@ def render_results() -> None:
         st.markdown(helplines_markdown())
 
     st.markdown(
-        "<div style='color:#6f6a5e; font-size:0.78rem; margin-top:10px;'>"
+        "<div style='color:#8a8270; font-size:0.78rem; margin-top:10px;'>"
         "Screening snapshots, not diagnoses. PHQ-9 and GAD-7 are validated tools — "
         "but a number isn't a verdict."
         "</div>",
