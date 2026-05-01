@@ -187,11 +187,11 @@ label {
     background: transparent !important;
 }
 
-/* Markdown text */
-.stMarkdown, .stMarkdown p, .stMarkdown li, .stMarkdown div {
+/* Markdown text — scoped narrowly so it doesn't override our hero/result/banner colors */
+.stMarkdown p, .stMarkdown li {
     color: #2f2c25;
 }
-.stMarkdown strong { color: #1f1d18; }
+.stMarkdown p strong, .stMarkdown li strong { color: #1f1d18; }
 .stMarkdown a { color: #b8762e; text-decoration: none; }
 .stMarkdown a:hover { color: #a36422; text-decoration: underline; }
 
