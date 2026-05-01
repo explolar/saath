@@ -205,14 +205,70 @@ label {
 [data-testid="stAlert"] p { color: #8a3030; }
 [data-testid="stAlert"] strong { color: #6a1f1f; }
 
-/* Mobile */
+/* Mobile — tablets and below */
 @media (max-width: 768px) {
-    .saath-stage { padding: 14px 16px 10px; }
-    .saath-title { font-size: 1.4rem; }
-    .stButton > button { font-size: 0.85rem; white-space: normal; line-height: 1.2; }
-    .block-container { padding: 1rem 0.6rem 6rem 0.6rem !important; }
+    .block-container { padding: 0.6rem 0.7rem 6rem 0.7rem !important; }
+
+    .saath-stage {
+        margin: -1rem -0.7rem 6px -0.7rem;
+        padding: 14px 16px 10px;
+    }
+    .saath-title { font-size: 1.5rem; }
+    .saath-subtitle { font-size: 0.74rem; }
+    .saath-disclaimer { font-size: 0.72rem; padding: 0 4px; }
+
+    .stButton > button, .stDownloadButton > button {
+        font-size: 0.85rem;
+        white-space: normal;
+        line-height: 1.2;
+        min-height: 44px;          /* iOS tap-target minimum */
+        padding: 8px 10px;
+        word-break: break-word;
+    }
+
+    .phq-q-text { font-size: 1rem; line-height: 1.5; }
+    .phq-q-num { font-size: 0.7rem; }
+    .phq-progress { margin-bottom: 14px; }
+
+    .saath-result { padding: 16px; border-radius: 12px; }
+    .saath-result-score { font-size: 2.1rem; }
+    .saath-result-label { font-size: 0.85rem; }
+    .saath-result-body { font-size: 0.88rem; }
+
+    .saath-crisis-banner {
+        font-size: 0.8rem;
+        padding: 9px 12px;
+        line-height: 1.45;
+    }
+
+    [data-testid="stChatMessage"] { padding: 4px 8px; }
+    [data-testid="stChatInput"] { border-radius: 10px; }
 }
+
+/* Mobile — phones */
 @media (max-width: 480px) {
+    .saath-title { font-size: 1.3rem; }
+    .saath-subtitle { font-size: 0.7rem; }
+    .saath-disclaimer { font-size: 0.7rem; line-height: 1.4; }
+
+    .stButton > button, .stDownloadButton > button {
+        font-size: 0.8rem;
+        padding: 8px 6px;
+    }
+
+    .phq-q-text { font-size: 0.95rem; }
+    .saath-result-score { font-size: 1.9rem; }
+
+    /* 4-option PHQ-9 / GAD-7 answer row wraps to 2x2 on phones */
+    [data-testid="stHorizontalBlock"]:has(> [data-testid="column"]:nth-child(4)) {
+        flex-wrap: wrap;
+        gap: 0.5rem 0;
+    }
+    [data-testid="stHorizontalBlock"]:has(> [data-testid="column"]:nth-child(4)) > [data-testid="column"] {
+        flex: 1 1 calc(50% - 0.25rem) !important;
+        min-width: calc(50% - 0.25rem) !important;
+    }
+
     [data-testid="stBottom"] { padding-bottom: env(safe-area-inset-bottom); }
 }
 </style>
